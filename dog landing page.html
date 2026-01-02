@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Purebred Dogs for Sale</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+    url('hero-dog.jpg') center/cover no-repeat;
+    color: #fff;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 34px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 24px;
+    margin: 8px;
+    background: #d4a017;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.cta {
+    background: #2f4f4f;
+    color: #fff;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+footer {
+    background: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #25d366;
+    color: #fff;
+    padding: 14px 18px;
+    border-radius: 50px;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Healthy, Purebred Dogs Raised With Care</h1>
+    <p>Vaccinated • Well trained • Trusted breeders</p>
+    <a class="btn" href="tel:YOUR_PHONE_NUMBER">Call Now</a>
+    <a class="btn" href="https://wa.me/YOUR_WHATSAPP_NUMBER">Chat on WhatsApp</a>
+</header>
+
+<section>
+<h2>Why Choose Us</h2>
+<div class="grid">
+    <div class="card">Vet checked and vaccinated dogs</div>
+    <div class="card">Clean and safe environment</div>
+    <div class="card">Strong bloodlines and pure breeds</div>
+    <div class="card">Support even after purchase</div>
+</div>
+</section>
+
+<section>
+<h2>Available Breeds</h2>
+<div class="grid">
+    <div class="card"><img src="eskimo.jpg"><h3>Eskimo</h3></div>
+    <div class="card"><img src="lhasa.jpg"><h3>Lhasa Apso</h3></div>
+    <div class="card"><img src="germanshepherd.jpg"><h3>German Shepherd</h3></div>
+    <div class="card"><img src="rottweiler.jpg"><h3>Rottweiler</h3></div>
+    <div class="card"><img src="boerboel.jpg"><h3>Boerboel</h3></div>
+    <div class="card"><img src="canecorso.jpg"><h3>Cane Corso</h3></div>
+    <div class="card"><img src="caucasian.jpg"><h3>Caucasian Shepherd</h3></div>
+    <div class="card"><img src="pitbull.jpg"><h3>Pit Bull</h3></div>
+    <div class="card"><img src="pug.jpg"><h3>Pug</h3></div>
+    <div class="card"><img src="more.jpg"><h3>And more</h3></div>
+</div>
+</section>
+
+<section>
+<h2>Health & Care Assurance</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">
+All dogs come with proper vaccination records, quality feeding routines,
+and regular medical checks. Our focus is healthy and well behaved dogs.
+</p>
+</section>
+
+<section>
+<h2>Delivery Information</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">
+Nationwide delivery available. Safe and reliable transportation.
+Pickup option also available.
+</p>
+</section>
+
+<section>
+<h2>What Customers Say</h2>
+<div class="grid">
+    <div class="card">Healthy puppy and smooth transaction.</div>
+    <div class="card">Professional service and clean environment.</div>
+    <div class="card">Delivered safely and on time.</div>
+</div>
+</section>
+
+<section>
+<h2>Contact Us</h2>
+
+<form id="whatsappForm" style="max-width:500px;margin:auto;">
+    <input id="name" type="text" placeholder="Your Name" required style="width:100%;padding:12px;margin-bottom:10px;">
+    <input id="phone" type="tel" placeholder="Phone Number" required style="width:100%;padding:12px;margin-bottom:10px;">
+    <textarea id="message" placeholder="Message" rows="4" style="width:100%;padding:12px;margin-bottom:10px;"></textarea>
+    <button class="btn" type="submit">Send via WhatsApp</button>
+</form>
+</section>
+
+<div class="cta">
+<h2>Ready to Own a Dog?</h2>
+<p>Contact us now to check availability</p>
+<a class="btn" href="tel:YOUR_PHONE_NUMBER">Call Now</a>
+<a class="btn" href="https://wa.me/YOUR_WHATSAPP_NUMBER">WhatsApp Us</a>
+</div>
+
+<footer>
+<p>© 2026 Trusted Dog Breeders</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/YOUR_WHATSAPP_NUMBER">WhatsApp</a>
+
+<script>
+document.getElementById("whatsappForm").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    var name = document.getElementById("name").value;
+    var phone = document.getElementById("phone").value;
+    var message = document.getElementById("message").value;
+
+    var text =
+        "Name: " + name + "%0A" +
+        "Phone: " + phone + "%0A" +
+        "Message: " + message;
+
+    var url = "https://wa.me/YOUR_WHATSAPP_NUMBER?text=" + text;
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
